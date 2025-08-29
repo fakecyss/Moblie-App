@@ -1,0 +1,20 @@
+# Miscellaneous
+*.iml
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.metadata
+.packages
+build/
+
+# IDEs
+.vscode/
+
+# Added by Gemini CLI
+android/
+ios/
+windows/
+macos/
+linux/
+web/
